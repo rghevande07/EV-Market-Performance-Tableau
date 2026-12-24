@@ -32,3 +32,33 @@ Data Analytics with Tableau capstone project analyzing Electric Vehicle Market P
   7. **Heatmap (`Battery_Category_Heatmap`):** Average driving range (km) and customer rating across Battery Type and Vehicle Category.
   8. **Choropleth Map (`Global_Manufacturing_Map`):** Global EV manufacturing output and CO2 savings by country.
   9. **Scatter Plot (`Range_vs_Price_Scatter`):** Average vehicle price vs. driving range segmented by Range Efficiency Tier.
+
+### Stage 4: Dashboard (`EV_Market_Dashboard`)
+- **Workbook Saved:** Updated packaged/working workbook inside `02_Tableau_Workbooks/` and published to Tableau Public 2026.3.
+- **Responsive Dashboard Design:** Built `EV Market Performance & Insights` combining the top KPI summary strip (`2.32B` Annual Sales, `4.09` Avg. Rating, `324 km` Avg. Range, `$117.02T` Est. Revenue), global dropdown filters (`Manufacturing Country`, `Manufacturer`, `Category`), and 6 core analytical views.
+- **Visual Polish & Executive Titles:** Replaced raw worksheet names with clean titles (`Annual Sales by EV Category`, `Top Manufacturers by Market Share`, `Range & Rating by Battery Type`, `EV Sales Trend (2018–2026)`, `Market Share by Battery Type`, `Global EV Manufacturing Footprint`), refined trend line axis scaling, and formatted large currency/unit KPIs.
+- **Interactive Filter Actions:** Enabled cross-filtering (`Use as Filter` and `All Using This Data Source`) so selecting any category, manufacturer, battery chemistry, or country updates the entire dashboard dynamically.
+
+### Stage 4: Dashboard (`EV_Market_Dashboard`)
+- **Workbook Saved:** Updated packaged/working workbook inside `02_Tableau_Workbooks/` and published to Tableau Public 2026.3.
+- **Responsive Dashboard Design:** Built `EV Market Performance & Insights` combining the top KPI summary strip (`2.32B` Annual Sales, `4.09` Avg. Rating, `324 km` Avg. Range, `$117.02T` Est. Revenue), global dropdown filters (`Manufacturing Country`, `Manufacturer`, `Category`), and 6 core analytical views.
+- **Visual Polish & Executive Titles:** Replaced raw worksheet names with clean titles (`Annual Sales by EV Category`, `Top Manufacturers by Market Share`, `Range & Rating by Battery Type`, `EV Sales Trend (2018–2026)`, `Market Share by Battery Type`, `Global EV Manufacturing Footprint`), refined trend line axis scaling, and formatted large currency/unit KPIs.
+- **Interactive Filter Actions:** Enabled cross-filtering (`Use as Filter` and `All Using This Data Source`) so selecting any category, manufacturer, battery chemistry, or country updates the entire dashboard dynamically.
+
+### Stage 4: Dashboard (`EV_Market_Dashboard`)
+- **Workbook Saved:** Updated packaged/working workbook inside `02_Tableau_Workbooks/` and published to Tableau Public 2026.3.
+- **Responsive Dashboard Design:** Built `EV Market Performance & Insights` combining the top KPI summary strip (`2.32B` Annual Sales, `4.09` Avg. Rating, `324 km` Avg. Range, `$117.02T` Est. Revenue), global dropdown filters (`Manufacturing Country`, `Manufacturer`, `Category`), and 6 core analytical views.
+- **Visual Polish & Executive Titles:** Replaced raw worksheet names with clean titles (`Annual Sales by EV Category`, `Top Manufacturers by Market Share`, `Range & Rating by Battery Type`, `EV Sales Trend (2018–2026)`, `Market Share by Battery Type`, `Global EV Manufacturing Footprint`), refined trend line axis scaling, and formatted large currency/unit KPIs.
+- **Interactive Filter Actions:** Enabled cross-filtering (`Use as Filter` and `All Using This Data Source`) so selecting any category, manufacturer, battery chemistry, or country updates the entire dashboard dynamically.
+
+### Stage 4: Dashboard (`EV_Market_Dashboard`)
+- **Workbook Saved:** Updated packaged/working workbook inside `02_Tableau_Workbooks/` and published to Tableau Public 2026.3.
+- **Responsive Dashboard Design:** Built `EV Market Performance & Insights` combining the top KPI summary strip (`2.32B` Annual Sales, `4.09` Avg. Rating, `324 km` Avg. Range, `$117.02T` Est. Revenue), global dropdown filters (`Manufacturing Country`, `Manufacturer`, `Category`), and 6 core analytical views.
+- **Visual Polish & Executive Titles:** Replaced raw worksheet names with clean titles (`Annual Sales by EV Category`, `Top Manufacturers by Market Share`, `Range & Rating by Battery Type`, `EV Sales Trend (2018–2026)`, `Market Share by Battery Type`, `Global EV Manufacturing Footprint`), refined trend line axis scaling, and formatted large currency/unit KPIs.
+- **Interactive Filter Actions:** Enabled cross-filtering (`Use as Filter` and `All Using This Data Source`) so selecting any category, manufacturer, battery chemistry, or country updates the entire dashboard dynamically.
+
+### Stage 4: Dashboard (`EV_Market_Dashboard`)
+- **Workbook Saved:** Updated packaged/working workbook inside `02_Tableau_Workbooks/` and published to Tableau Public 2026.3.
+- **Responsive Dashboard Design:** Built `EV Market Performance & Insights` combining the top KPI summary strip (`2.32B` Annual Sales, `4.09` Avg. Rating, `324 km` Avg. Range, `$117.02T` Est. Revenue), global dropdown filters (`Manufacturing Country`, `Manufacturer`, `Category`), and 6 core analytical views.
+- **Visual Polish & Executive Titles:** Replaced raw worksheet names with clean titles (`Annual Sales by EV Category`, `Top Manufacturers by Market Share`, `Range & Rating by Battery Type`, `EV Sales Trend (2018–2026)`, `Market Share by Battery Type`, `Global EV Manufacturing Footprint`), refined trend line axis scaling, and formatted large currency/unit KPIs.
+- **Interactive Filter Actions:** Enabled cross-filtering (`Use as Filter` and `All Using This Data Source`) so selecting any category, manufacturer, battery chemistry, or country updates the entire dashboard dynamically.
