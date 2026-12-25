@@ -45,3 +45,9 @@ Data Analytics with Tableau capstone project analyzing Electric Vehicle Market P
   2. **Regional Manufacturing Density:** Multi-year production trajectory and regional concentration across major automotive markets.
   3. **Emerging EV Production Hubs:** High-growth manufacturing expansion across emerging markets (India, Vietnam, South Korea).
   4. **Supply Chain & Ecosystem Overview:** Full interactive `EV_Market_Dashboard` integration linking battery chemistries (LFP, NMC, Solid-State), manufacturers, and global distribution.
+
+### Stage 6: Performance Testing
+- **Amount of Data Rendered:** Verified smooth ingestion and real-time rendering across the unified 300,000-row dataset (200,000 train + 100,000 test records across 38 fields) with sub-second visual updates.
+- **Utilization of Filters:** Tested simultaneous multi-filter queries (`Manufacturing Country`, `Manufacturer`, `Category`) configured via `All Using This Data Source` alongside cross-sheet dashboard filter actions.
+- **Number of Calculated Fields:** Validated 5 custom Tableau calculated fields (`Market Share %`, `Clean Annual Sales`, `Range Efficiency Tier`, `Price Segment`, `Total Estimated Revenue (USD)`).
+- **Number of Visualizations / Graphs:** Verified zero rendering errors across all 9 unique worksheets, 1 responsive interactive dashboard (`EV_Market_Dashboard`), and 1 4-scene Tableau Story (`EV_Manufacturing_Story`).
