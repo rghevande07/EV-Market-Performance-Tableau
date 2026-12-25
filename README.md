@@ -38,3 +38,10 @@ Data Analytics with Tableau capstone project analyzing Electric Vehicle Market P
 - **Responsive Dashboard Design:** Built `EV Market Performance & Insights` combining the top KPI summary strip (`2.32B` Annual Sales, `4.09` Avg. Rating, `324 km` Avg. Range, `$117.02T` Est. Revenue), global dropdown filters (`Manufacturing Country`, `Manufacturer`, `Category`), and 6 core analytical views.
 - **Visual Polish & Executive Titles:** Replaced raw worksheet names with clean titles (`Annual Sales by EV Category`, `Top Manufacturers by Market Share`, `Range & Rating by Battery Type`, `EV Sales Trend (2018–2026)`, `Market Share by Battery Type`, `Global EV Manufacturing Footprint`), refined trend line axis scaling, and formatted large currency/unit KPIs.
 - **Interactive Filter Actions:** Enabled cross-filtering (`Use as Filter` and `All Using This Data Source`) so selecting any category, manufacturer, battery chemistry, or country updates the entire dashboard dynamically.
+
+### Stage 5: Data Story (`EV_Manufacturing_Story`)
+- **4-Scene Narrative Structure:** Built an interactive Tableau Story examining the global EV manufacturing ecosystem:
+  1. **Global EV Manufacturing Footprint:** Worldwide distribution of EV production capacity and leading manufacturing countries.
+  2. **Regional Manufacturing Density:** Multi-year production trajectory and regional concentration across major automotive markets.
+  3. **Emerging EV Production Hubs:** High-growth manufacturing expansion across emerging markets (India, Vietnam, South Korea).
+  4. **Supply Chain & Ecosystem Overview:** Full interactive `EV_Market_Dashboard` integration linking battery chemistries (LFP, NMC, Solid-State), manufacturers, and global distribution.
