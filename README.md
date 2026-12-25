@@ -55,3 +55,7 @@ Data Analytics with Tableau capstone project analyzing Electric Vehicle Market P
 ### Stage 7: Web Integration (`03_Web_Integration_Flask`)
 - **Published to Tableau Public:** Uploaded the complete workbook (`EV_Market_Dashboard` and `EV_Manufacturing_Story`) to Tableau Public for live cloud hosting.
 - **Flask Web Application:** Built `app.py` and responsive dark-themed UI (`templates/index.html`) embedding both the interactive Dashboard and 4-scene Story via Tableau Public embed endpoints (`?:showVizHome=no&:embed=yes`).
+
+### Stage 8: Project Demonstration & Documentation (`04_Documentation_and_Demo`)
+- **Step-by-Step Documentation:** Created comprehensive end-to-end project documentation in `04_Documentation_and_Demo/Project_Documentation.md`.
+- **End-to-End Video Walkthrough:** Recorded and uploaded the project demonstration covering data preparation, 9 visualizations, interactive dashboard, 4-scene story, and Flask web integration[cite: 22].
