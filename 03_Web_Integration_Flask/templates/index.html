@@ -1,0 +1,282 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EV Market Dashboard &amp; Story | EV Insights</title>
+  <style>
+    :root {
+      --bg-dark: #0a0908;
+      --bg-card: #141210;
+      --border-subtle: #26221e;
+      --accent-gold: #e59a10;
+      --accent-gold-hover: #f5aa1f;
+      --text-main: #f8f7f5;
+      --text-muted: #a69f95;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; scroll-behavior: smooth; }
+    body {
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      background-color: var(--bg-dark);
+      color: var(--text-main);
+      line-height: 1.6;
+    }
+
+    /* Sticky Navbar */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(10, 9, 8, 0.92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border-subtle);
+      padding: 1rem 4%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+    .brand { font-size: 1.35rem; font-weight: 700; letter-spacing: -0.5px; color: #fff; text-decoration: none; }
+    nav { display: flex; gap: 1.5rem; flex-wrap: wrap; }
+    nav a { color: var(--text-muted); text-decoration: none; font-size: 0.95rem; font-weight: 500; transition: color 0.2s; }
+    nav a:hover, nav a.active { color: var(--accent-gold); }
+    .nav-actions { display: flex; gap: 0.75rem; }
+
+    .btn {
+      padding: 0.65rem 1.35rem;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 0.9rem;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      transition: all 0.2s;
+      cursor: pointer;
+    }
+    .btn-primary { background: var(--accent-gold); color: #0a0908; border: none; }
+    .btn-primary:hover { background: var(--accent-gold-hover); transform: translateY(-1px); }
+    .btn-outline { background: transparent; color: #fff; border: 1px solid var(--border-subtle); }
+    .btn-outline:hover { border-color: var(--accent-gold); color: var(--accent-gold); }
+
+    /* Hero Section */
+    .hero {
+      text-align: center;
+      padding: 4.5rem 4% 3rem;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+    .hero h1 { font-size: clamp(2.2rem, 5vw, 3.6rem); font-weight: 800; line-height: 1.15; margin-bottom: 1.25rem; }
+    .hero h1 span {
+      color: var(--accent-gold);
+      border-bottom: 3px solid var(--accent-gold);
+      padding-bottom: 2px;
+    }
+    .hero p { color: var(--text-muted); font-size: 1.1rem; max-width: 680px; margin: 0 auto 2rem; }
+    .hero-buttons { display: flex; justify-content: center; gap: 1rem; flex-wrap: wrap; }
+
+    /* Section Containers */
+    section { padding: 3.5rem 2.5%; max-width: 1660px; margin: 0 auto; }
+    .section-header { margin-bottom: 1.5rem; }
+    .section-header h2 { font-size: 1.9rem; font-weight: 700; margin-bottom: 0.4rem; }
+    .section-header p { color: var(--text-muted); }
+
+    /* Proportional 1600x900 Tableau Scaler */
+    .viz-scaler-outer {
+      width: 100%;
+      max-width: 1600px;
+      margin: 0 auto;
+      overflow: hidden;
+      border-radius: 14px;
+      border: 1px solid var(--border-subtle);
+      background: #ffffff;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
+    }
+    .viz-scaler-inner {
+      width: 1600px;
+      transform-origin: top left;
+    }
+
+    /* About / Insights Grid */
+    .insights-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.25rem;
+      margin-top: 2rem;
+    }
+    .insight-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 12px;
+      padding: 1.5rem;
+    }
+    .insight-card h3 { color: var(--accent-gold); font-size: 1.15rem; margin-bottom: 0.5rem; }
+    .insight-card p { color: var(--text-muted); font-size: 0.95rem; }
+
+    footer {
+      border-top: 1px solid var(--border-subtle);
+      text-align: center;
+      padding: 2rem 5%;
+      color: var(--text-muted);
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <a href="#home" class="brand">EV Insights</a>
+    <nav>
+      <a href="#home" class="active">Home</a>
+      <a href="#about">About</a>
+      <a href="#features">Features</a>
+      <a href="#dashboard">Dashboard</a>
+      <a href="#story">Story</a>
+    </nav>
+    <div class="nav-actions">
+      <a href="#dashboard" class="btn btn-primary">Explore Dashboard</a>
+      <a href="#story" class="btn btn-primary">Explore Story</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section id="home" class="hero">
+      <h1>Transform Your Workflow With <span>Seamless Analytics</span></h1>
+      <p>
+        Explore live EV market intelligence, adoption trends, and the story behind the growth of
+        electric mobility across 300,000+ vehicle records through an interactive Tableau &amp; Flask experience.
+      </p>
+      <div class="hero-buttons">
+        <a href="#dashboard" class="btn btn-primary">Explore the Dashboard &rarr;</a>
+        <a href="#story" class="btn btn-outline">Explore Story</a>
+      </div>
+    </section>
+
+    <!-- Interactive Dashboard Embed -->
+    <section id="dashboard">
+      <div class="section-header">
+        <h2>Interactive EV Market Performance Dashboard</h2>
+        <p>Filter dynamically by Manufacturing Country, Manufacturer, and EV Category in real time.</p>
+      </div>
+      <div class="viz-scaler-outer" id="dashOuter">
+        <div class="viz-scaler-inner" id="dashInner">
+          <div class='tableauPlaceholder' id='viz1798208194463' style='position: relative; width: 1600px; height: 927px;'>
+            <noscript>
+              <a href='#'>
+                <img alt='EV Market Performance Dashboard' src='https://public.tableau.com/static/images/EV/EV_Market_Performance_InsightsGreen/EVMarketPerformanceDashboard/1_rss.png' style='border: none' />
+              </a>
+            </noscript>
+            <object class='tableauViz' style='display:none; width: 1600px; height: 927px;'>
+              <param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F' />
+              <param name='embed_code_version' value='3' />
+              <param name='site_root' value='' />
+              <param name='name' value='EV_Market_Performance_InsightsGreen/EVMarketPerformanceDashboard' />
+              <param name='tabs' value='no' />
+              <param name='toolbar' value='yes' />
+              <param name='static_image' value='https://public.tableau.com/static/images/EV/EV_Market_Performance_InsightsGreen/EVMarketPerformanceDashboard/1.png' />
+              <param name='animate_transition' value='yes' />
+              <param name='display_static_image' value='yes' />
+              <param name='display_spinner' value='yes' />
+              <param name='display_overlay' value='yes' />
+              <param name='display_count' value='yes' />
+              <param name='language' value='en-GB' />
+            </object>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Story Embed -->
+    <section id="story">
+      <div class="section-header">
+        <h2>Global EV Manufacturing Ecosystem Story</h2>
+        <p>Step through our 4-scene narrative covering global manufacturing footprint, regional density, emerging hubs, and supply chain dynamics.</p>
+      </div>
+      <div class="viz-scaler-outer" id="storyOuter">
+        <div class="viz-scaler-inner" id="storyInner">
+          <div class='tableauPlaceholder' id='viz1798208089638' style='position: relative; width: 1600px; height: 977px;'>
+            <noscript>
+              <a href='#'>
+                <img alt='Global EV Manufacturing Ecosystem &amp; Market Insights' src='https://public.tableau.com/static/images/EV/EV_Market_Performance_InsightsGreen/Story1/1_rss.png' style='border: none' />
+              </a>
+            </noscript>
+            <object class='tableauViz' style='display:none; width: 1600px; height: 977px;'>
+              <param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F' />
+              <param name='embed_code_version' value='3' />
+              <param name='site_root' value='' />
+              <param name='name' value='EV_Market_Performance_InsightsGreen/Story1' />
+              <param name='tabs' value='no' />
+              <param name='toolbar' value='yes' />
+              <param name='static_image' value='https://public.tableau.com/static/images/EV/EV_Market_Performance_InsightsGreen/Story1/1.png' />
+              <param name='animate_transition' value='yes' />
+              <param name='display_static_image' value='yes' />
+              <param name='display_spinner' value='yes' />
+              <param name='display_overlay' value='yes' />
+              <param name='display_count' value='yes' />
+              <param name='language' value='en-GB' />
+            </object>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About & Key Insights -->
+    <section id="about">
+      <div class="section-header">
+        <h2>Insights Behind the EV Story</h2>
+        <p>Tracking adoption, momentum, and market transformation across global EV manufacturers.</p>
+      </div>
+      <div id="features" class="insights-grid">
+        <div class="insight-card">
+          <h3>Market Growth</h3>
+          <p>EV adoption continues to accelerate across 2018–2026 as affordability, range, and charging infrastructure expand globally.</p>
+        </div>
+        <div class="insight-card">
+          <h3>Technology Shift</h3>
+          <p>NMC and LFP battery chemistries lead commercial adoption while Solid-State and Sodium-Ion drive next-gen efficiency.</p>
+        </div>
+        <div class="insight-card">
+          <h3>Consumer Confidence</h3>
+          <p>An average customer rating of 4.09/5 and 324 km average driving range reflect mature electric vehicle engineering.</p>
+        </div>
+        <div class="insight-card">
+          <h3>Actionable Insights</h3>
+          <p>Every interactive chart enables executives, BI analysts, and policymakers to benchmark manufacturers and regional hubs.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    EV Market Performance &amp; Insights &bull; Built with Tableau Public &amp; Python Flask (SmartBridge Capstone)
+  </footer>
+
+  <!-- Load Tableau JS Embed API Once -->
+  <script type="text/javascript" src="https://public.tableau.com/javascripts/api/viz_v1.js"></script>
+
+  <!-- Proportionally Scale 1600px Canvas to Fit Screen Width -->
+  <script>
+    function scaleTableauFrames() {
+      const pairs = [
+        { outer: 'dashOuter', inner: 'dashInner', nativeW: 1600, nativeH: 927 },
+        { outer: 'storyOuter', inner: 'storyInner', nativeW: 1600, nativeH: 977 }
+      ];
+      pairs.forEach(({ outer, inner, nativeW, nativeH }) => {
+        const outerEl = document.getElementById(outer);
+        const innerEl = document.getElementById(inner);
+        if (!outerEl || !innerEl) return;
+        const availableWidth = outerEl.clientWidth;
+        const scale = Math.min(1, availableWidth / nativeW);
+        innerEl.style.transform = `scale(${scale})`;
+        outerEl.style.height = `${Math.round(nativeH * scale)}px`;
+      });
+    }
+    window.addEventListener('load', scaleTableauFrames);
+    window.addEventListener('resize', scaleTableauFrames);
+  </script>
+
+</body>
+</html>
