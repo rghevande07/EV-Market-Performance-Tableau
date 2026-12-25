@@ -51,3 +51,7 @@ Data Analytics with Tableau capstone project analyzing Electric Vehicle Market P
 - **Utilization of Filters:** Tested simultaneous multi-filter queries (`Manufacturing Country`, `Manufacturer`, `Category`) configured via `All Using This Data Source` alongside cross-sheet dashboard filter actions.
 - **Number of Calculated Fields:** Validated 5 custom Tableau calculated fields (`Market Share %`, `Clean Annual Sales`, `Range Efficiency Tier`, `Price Segment`, `Total Estimated Revenue (USD)`).
 - **Number of Visualizations / Graphs:** Verified zero rendering errors across all 9 unique worksheets, 1 responsive interactive dashboard (`EV_Market_Dashboard`), and 1 4-scene Tableau Story (`EV_Manufacturing_Story`).
+
+### Stage 7: Web Integration (`03_Web_Integration_Flask`)
+- **Published to Tableau Public:** Uploaded the complete workbook (`EV_Market_Dashboard` and `EV_Manufacturing_Story`) to Tableau Public for live cloud hosting.
+- **Flask Web Application:** Built `app.py` and responsive dark-themed UI (`templates/index.html`) embedding both the interactive Dashboard and 4-scene Story via Tableau Public embed endpoints (`?:showVizHome=no&:embed=yes`).
